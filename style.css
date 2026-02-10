@@ -1,0 +1,53 @@
+
+/* css reset */
+
+*,*::after,*::before{
+
+    box-sizing: border-box;
+    margin:0;
+    padding: 0;
+}
+
+html{
+
+    /* 10px */
+    font-size: 62.5%;
+}
+
+.container{
+    background-color: red;
+    /* one directional layout tool */
+    display: flex;
+    justify-content:center;
+    align-items: center;
+    height: 100vh;
+    gap: 1rem;
+}
+
+
+.box-1{
+
+    background-color: green;
+    padding:1rem 1.5rem;
+
+}
+.box-2{
+
+   margin-top: 2rem;
+   background-color: rgb(36, 146, 36);
+   padding:1rem 1.5rem;
+
+    /* align-self: stretch; */
+}
+.box-3{
+
+    margin-top: 3rem;
+    background-color: green;
+   padding:1rem 1.5rem;
+}
+.box-4{
+
+    margin-top: 4rem;
+    background-color: rgb(36, 146, 36);
+    padding:1rem 1.5rem;
+}
